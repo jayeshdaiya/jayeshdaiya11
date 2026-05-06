@@ -1,0 +1,24 @@
+#guessing Game
+echo "🎮 Welcome to Number Guessing Game"
+echo "----------------------------------"
+
+
+number=$(( RANDOM % 100 + 1 ))
+attempts=0
+guess=0
+echo "Guess a number between 1 and 100"
+# Loop until correct guess
+while [ $guess -ne $number ]
+do
+    read -p "Enter your guess: " guess
+    attempts=$((attempts + 1))
+    if [ $guess -lt $number ]
+    then
+        echo " Too Low! Try again."
+    elif [ $guess -gt $number ]
+    then
+        echo " Too High! Try again."
+    else
+        echo " Correct! You guessed it in $at@
+    fi
+done
